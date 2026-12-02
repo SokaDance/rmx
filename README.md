@@ -6,3 +6,7 @@ rmx is a golang implementation of a recursive mutex
 ```bash
 go get -u github.com/SokaDance/rmx
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
